@@ -1,0 +1,167 @@
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+.carousel-wrap{width:100%;overflow:hidden;padding:16px 0}
+.track{display:flex;gap:16px;transition:transform 0.4s cubic-bezier(.4,0,.2,1)}
+.slide{min-width:640px;border-radius:16px;overflow:hidden;display:flex;height:220px;border:0.5px solid var(--color-border-tertiary)}
+.slide-left{padding:28px 32px;display:flex;flex-direction:column;justify-content:space-between;flex:1}
+.slide-right{width:180px;display:flex;align-items:center;justify-content:center;font-size:72px;flex-shrink:0}
+.badge{display:inline-block;font-size:11px;font-weight:500;padding:4px 10px;border-radius:20px;margin-bottom:10px;letter-spacing:.5px}
+.product-name{font-size:22px;font-weight:500;color:var(--color-text-primary);margin-bottom:4px}
+.product-desc{font-size:13px;color:var(--color-text-secondary);margin-bottom:14px}
+.price-row{display:flex;align-items:baseline;gap:10px}
+.price-now{font-size:26px;font-weight:500}
+.price-was{font-size:14px;color:var(--color-text-tertiary);text-decoration:line-through}
+.save-tag{font-size:12px;padding:3px 8px;border-radius:6px;font-weight:500}
+.cta{margin-top:12px;display:inline-block;font-size:13px;font-weight:500;padding:8px 18px;border-radius:8px;border:none;cursor:pointer}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--color-border-secondary);cursor:pointer;transition:background .2s,width .2s;border:none}
+.dot.active{background:#f5a623;width:22px;border-radius:4px}
+.nav-row{display:flex;justify-content:space-between;align-items:center;padding:0 2px;margin-bottom:10px}
+.nav-btn{background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);color:var(--color-text-primary);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center}
+.timer{font-size:12px;color:var(--color-text-secondary);display:flex;align-items:center;gap:6px}
+.timer-box{background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);border-radius:6px;padding:2px 7px;font-size:13px;font-weight:500;color:var(--color-text-primary);font-variant-numeric:tabular-nums}
+</style>
+
+<h2 class="sr-only">Qamazon discount carousel — 5 featured product deals</h2>
+
+<div class="nav-row">
+  <div class="timer">
+    <i class="ti ti-clock" aria-hidden="true" style="font-size:15px"></i>
+    Deals end in
+    <span class="timer-box" id="hh">05</span>:
+    <span class="timer-box" id="mm">59</span>:
+    <span class="timer-box" id="ss">43</span>
+  </div>
+  <div style="display:flex;gap:8px">
+    <button class="nav-btn" onclick="go(-1)" aria-label="Previous"><i class="ti ti-arrow-left"></i></button>
+    <button class="nav-btn" onclick="go(1)" aria-label="Next"><i class="ti ti-arrow-right"></i></button>
+  </div>
+</div>
+
+<div class="carousel-wrap">
+  <div class="track" id="track">
+
+    <div class="slide" style="background:#fff8ee">
+      <div class="slide-left">
+        <div>
+          <span class="badge" style="background:#f5a623;color:#412402">40% OFF</span>
+          <div class="product-name">Sony WH-1000XM5</div>
+          <div class="product-desc">Wireless noise-cancelling headphones — best in class ANC</div>
+          <div class="price-row">
+            <span class="price-now" style="color:#854f0b">$179</span>
+            <span class="price-was">$299</span>
+            <span class="save-tag" style="background:#faeeda;color:#854f0b">Save $120</span>
+          </div>
+        </div>
+        <button class="cta" style="background:#f5a623;color:#412402" onclick="sendPrompt('Tell me more about the Sony WH-1000XM5 headphones deal on Qamazon')">Shop now ↗</button>
+      </div>
+      <div class="slide-right" style="background:#faeeda;font-size:64px">🎧</div>
+    </div>
+
+    <div class="slide" style="background:#eef4ff">
+      <div class="slide-left">
+        <div>
+          <span class="badge" style="background:#378add;color:#042c53">35% OFF</span>
+          <div class="product-name">Samsung 65" QLED TV</div>
+          <div class="product-desc">4K Ultra HD smart TV with Quantum Dot technology</div>
+          <div class="price-row">
+            <span class="price-now" style="color:#185fa5">$649</span>
+            <span class="price-was">$999</span>
+            <span class="save-tag" style="background:#e6f1fb;color:#185fa5">Save $350</span>
+          </div>
+        </div>
+        <button class="cta" style="background:#378add;color:#fff" onclick="sendPrompt('Tell me more about the Samsung QLED TV deal on Qamazon')">Shop now ↗</button>
+      </div>
+      <div class="slide-right" style="background:#b5d4f4;font-size:64px">📺</div>
+    </div>
+
+    <div class="slide" style="background:#f0fdf4">
+      <div class="slide-left">
+        <div>
+          <span class="badge" style="background:#639922;color:#173404">50% OFF</span>
+          <div class="product-name">Ninja Air Fryer Pro</div>
+          <div class="product-desc">6-quart XL capacity — fry, roast, bake & dehydrate</div>
+          <div class="price-row">
+            <span class="price-now" style="color:#3b6d11">$64</span>
+            <span class="price-was">$129</span>
+            <span class="save-tag" style="background:#eaf3de;color:#3b6d11">Save $65</span>
+          </div>
+        </div>
+        <button class="cta" style="background:#639922;color:#fff" onclick="sendPrompt('Tell me more about the Ninja Air Fryer deal on Qamazon')">Shop now ↗</button>
+      </div>
+      <div class="slide-right" style="background:#c0dd97;font-size:64px">🍳</div>
+    </div>
+
+    <div class="slide" style="background:#fef0f0">
+      <div class="slide-left">
+        <div>
+          <span class="badge" style="background:#e24b4a;color:#fff">30% OFF</span>
+          <div class="product-name">Apple iPad 10th Gen</div>
+          <div class="product-desc">10.9" Liquid Retina display, A14 Bionic chip, all-day battery</div>
+          <div class="price-row">
+            <span class="price-now" style="color:#a32d2d">$349</span>
+            <span class="price-was">$499</span>
+            <span class="save-tag" style="background:#fcebeb;color:#a32d2d">Save $150</span>
+          </div>
+        </div>
+        <button class="cta" style="background:#e24b4a;color:#fff" onclick="sendPrompt('Tell me more about the Apple iPad deal on Qamazon')">Shop now ↗</button>
+      </div>
+      <div class="slide-right" style="background:#f7c1c1;font-size:64px">📱</div>
+    </div>
+
+    <div class="slide" style="background:#f5f0ff">
+      <div class="slide-left">
+        <div>
+          <span class="badge" style="background:#7f77dd;color:#fff">45% OFF</span>
+          <div class="product-name">Dyson V15 Detect</div>
+          <div class="product-desc">Laser dust detection, HEPA filtration, 60-min runtime</div>
+          <div class="price-row">
+            <span class="price-now" style="color:#3c3489">$329</span>
+            <span class="price-was">$599</span>
+            <span class="save-tag" style="background:#eeedfe;color:#3c3489">Save $270</span>
+          </div>
+        </div>
+        <button class="cta" style="background:#7f77dd;color:#fff" onclick="sendPrompt('Tell me more about the Dyson V15 Detect deal on Qamazon')">Shop now ↗</button>
+      </div>
+      <div class="slide-right" style="background:#cec bf6;font-size:64px">🧹</div>
+    </div>
+
+  </div>
+</div>
+
+<div class="dots" id="dots"></div>
+
+<script>
+const track = document.getElementById('track');
+const dotsEl = document.getElementById('dots');
+const total = 5;
+let cur = 0;
+
+for(let i=0;i<total;i++){
+  const d=document.createElement('button');
+  d.className='dot'+(i===0?' active':'');
+  d.setAttribute('aria-label','Go to slide '+(i+1));
+  d.onclick=()=>goTo(i);
+  dotsEl.appendChild(d);
+}
+
+function goTo(n){
+  cur=(n+total)%total;
+  track.style.transform=`translateX(calc(-${cur}*(640px + 16px)))`;
+  document.querySelectorAll('.dot').forEach((d,i)=>d.className='dot'+(i===cur?' active':''));
+}
+function go(dir){goTo(cur+dir);}
+
+let secs=21583;
+function tick(){
+  secs--;
+  if(secs<0)secs=21599;
+  const h=Math.floor(secs/3600);
+  const m=Math.floor((secs%3600)/60);
+  const s=secs%60;
+  document.getElementById('hh').textContent=String(h).padStart(2,'0');
+  document.getElementById('mm').textContent=String(m).padStart(2,'0');
+  document.getElementById('ss').textContent=String(s).padStart(2,'0');
+}
+setInterval(tick,1000);
+</script>
