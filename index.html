@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qamazon</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/96794b4212.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body id="top">
+    <nav class="navbar navbar-expand-lg" style="background-color: orange;">
+     <div class="container">
+    <a class="navbar-brand" href="#"><i class="fa-solid fa-q"></i>
+    </a>
+     <form class="d-flex mx-auto w-50" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">India EN</a>
+        <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Tamil</a></li>
+            <li><a class="dropdown-item" href="#">Hindi</a></li>
+            <li><a class="dropdown-item" href="#">Telegu</a></li>
+          </ul>
+          </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Select Region
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">India</a></li>
+            <li><a class="dropdown-item" href="#">Nearby India</a></li>
+            <li><a class="dropdown-item" href="#">Outside Asia</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"><i class="fa-solid fa-cart-arrow-down"></i> Shop</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Login</a>
+        </li>
+        <li class="nav-item">
+          <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#exampleModal">
+ Create Account
+</button>
+        </li>
+      </ul>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content qzn-signup">
+
+      <div class="modal-header qzn-signup-header">
+        <span class="qzn-signup-logo"><i class="fa-solid fa-q"></i> qamazon</span>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body qzn-signup-body">
+        <h3 id="exampleModalLabel">Create account</h3>
+
+        <form>
+          <div class="mb-3">
+            <label for="a6" class="form-label">Your name</label>
+            <input type="text" class="form-control" id="a6" placeholder="First and last name">
+          </div>
+
+          <div class="mb-3">
+            <label for="a7" class="form-label">Email or mobile phone number</label>
+            <input type="text" class="form-control" id="a7" placeholder="Email or phone number">
+          </div>
+
+          <div class="mb-3">
+            <label for="a8" class="form-label">Password</label>
+            <input type="password" class="form-control" id="a8" placeholder="At least 6 characters">
+            <div class="form-text">Passwords must be at least 6 characters.</div>
+          </div>
+
+          <div class="mb-4">
+            <label for="a9" class="form-label">Re-enter password</label>
+            <input type="password" class="form-control" id="a9" placeholder="Re-enter your password">
+          </div>
+
+          <button type="submit" class="btn qzn-signup-btn w-100">Continue</button>
+        </form>
+
+        <p class="qzn-signup-terms">
+          By creating an account, you agree to Qamazon's
+          <a href="#">Conditions of Use</a> and <a href="#">Privacy Notice</a>.
+        </p>
+      </div>
+
+      <div class="modal-footer qzn-signup-footer">
+        <p class="mb-0">Already have an account? <a href="#">Sign in</a></p>
+      </div>
+
+    </div>
+  </div>
+</div>
+</nav>
+<nav class="navbar navbar-expand-lg" style="background-color: rgba(0, 0, 139, 0.763);">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><i class="fa-solid fa-bars"></i></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent2" aria-controls="navbarSupportedContent2" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent2">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Fresh
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Vegetables</a></li>
+            <li><a class="dropdown-item" href="#">Meat</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">MX Player</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Sell</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Bestsell</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Today's deal</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Prime</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Mobile</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">New Releases</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Customer Service</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Amazon Pay</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Electronics</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Home & Kitchen</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Fashion</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  <!-- <img src="./qamazon_homepage_background.png" alt=""> -->
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./Pics for projects/image Qamazon.png" id="a1" class="d-block w-100" alt="..">
+    </div>
+    <div class="carousel-item">
+      <img src="./Pics for projects/image Qamazon2.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./Pics for projects/image Qamazon3.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./Pics for projects/image Qamazon4.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<div class="deals-row">
+    <!-- ===== CARD 1 ===== -->
+    <div class="deal-card">
+      <h3>Appliances for your home | Up to 55% off</h3>
+      <div class="item-grid">
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/Servicio Profesional para Calderas de Gas.jpg" alt=""></div>
+          <p>Air conditioners</p>
+        </div>
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/Fridge.jpg" alt=""></div>
+          <p>Refrigerators</p>
+        </div>
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/microwave.jpg" alt=""></div>
+          <p>Microwaves</p>
+        </div>
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/washingmachine.jpg" alt=""></div>
+          <p>Washing machines</p>
+        </div>
+      </div>
+      <a href="#">See more</a>
+    </div>
+ 
+    <!-- ===== CARD 2 ===== -->
+    <div class="deal-card">
+      <h3>Revamp your home in style</h3>
+      <div class="item-grid">
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/cushion.jpg" alt=""></div>
+          <p>Cushion covers, bedsheets & more</p>
+        </div>
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/vases.jpg" alt=""></div>
+          <p>Figurines, vases & more</p>
+        </div>
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/home storage.jpg" alt=""></div>
+          <p>Home storage</p>
+        </div>
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/lighting.jpg" alt=""></div>
+          <p>Lighting solutions</p>
+        </div>
+      </div>
+      <a href="#">Explore all</a>
+    </div>
+ 
+    <!-- ===== CARD 3 ===== -->
+    <div class="deal-card">
+      <h3>Starting ₹199 | Amazon Brands & more</h3>
+      <div class="item-grid">
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/bedsheets.jpg" alt=""></div>
+          <p>Starting ₹199 | Bedsheets</p>
+        </div>
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/curtains.jpg" alt=""></div>
+          <p>Starting ₹199 | Curtains</p>
+        </div>
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/ironing board.jpg" alt=""></div>
+          <p>Minimum 40% off | Ironing board & more</p>
+        </div>
+        <div class="item">
+          <div class="image-placeholder"><img src="./Pics for projects/homedecor.jpg" alt=""></div>
+          <p>Up to 60% off | Home decor</p>
+        </div>
+      </div>
+      <a href="#">See more</a>
+    </div>
+ 
+    <!-- ===== CARD 4 (sign-in style card, no grid) ===== -->
+    <div class="deal-card">
+      <h3>Sign in for your best experience</h3>
+      <a href="#" style="
+        display:block;
+        text-align:center;
+        background:#f7ca00;
+        color:#0f1111;
+        font-weight:600;
+        padding:10px 0;
+        border-radius:8px;
+        margin-top:8px;
+        text-decoration:none;">
+        Sign in securely
+      </a>
+    </div>
+ 
+  </div>
+<footer class="qzn-footer mt-auto">
+
+  <a href="#top" class="qzn-back-to-top">
+    <i class="fa-solid fa-chevron-up"></i>
+    <span>Back to top</span>
+  </a>
+
+  <div class="qzn-footer-links">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-6 col-md-3">
+          <h6>Get to Know Us</h6>
+          <ul class="list-unstyled">
+            <li><a href="#">About Qamazon</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Releases</a></li>
+            <li><a href="#">Qamazon Science</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h6>Make Money with Us</h6>
+          <ul class="list-unstyled">
+            <li><a href="#">Sell on Qamazon</a></li>
+            <li><a href="#">Sell Under Qamazon Accelerator</a></li>
+            <li><a href="#">Become an Affiliate</a></li>
+            <li><a href="#">Advertise Your Products</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h6>Qamazon Payment Products</h6>
+          <ul class="list-unstyled">
+            <li><a href="#">Qamazon Business Card</a></li>
+            <li><a href="#">Shop with Points</a></li>
+            <li><a href="#">Reload Your Balance</a></li>
+            <li><a href="#">Currency Converter</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h6>Let Us Help You</h6>
+          <ul class="list-unstyled">
+            <li><a href="#">Your Account</a></li>
+            <li><a href="#">Returns Centre</a></li>
+            <li><a href="#">100% Purchase Protection</a></li>
+            <li><a href="#">Help</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="qzn-footer-divider">
+
+  <div class="qzn-footer-mid">
+    <div class="container d-flex flex-wrap justify-content-center align-items-center gap-4 py-4">
+      <a href="#" class="qzn-footer-logo"><i class="fa-solid fa-q"></i> qamazon</a>
+
+      <div class="dropdown">
+        <button class="btn qzn-footer-select dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <i class="fa-solid fa-globe me-1"></i> English
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Tamil</a></li>
+          <li><a class="dropdown-item" href="#">Hindi</a></li>
+          <li><a class="dropdown-item" href="#">Telugu</a></li>
+        </ul>
+      </div>
+
+      <div class="dropdown">
+        <button class="btn qzn-footer-select dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <i class="fa-solid fa-location-dot me-1"></i> India
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">India</a></li>
+          <li><a class="dropdown-item" href="#">Nearby India</a></li>
+          <li><a class="dropdown-item" href="#">Outside Asia</a></li>
+        </ul>
+      </div>
+
+      <div class="dropdown">
+        <button class="btn qzn-footer-select dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <i class="fa-solid fa-indian-rupee-sign me-1"></i> INR
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">INR - ₹</a></li>
+          <li><a class="dropdown-item" href="#">USD - $</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="qzn-footer-bottom">
+    <div class="container d-flex flex-column flex-md-row justify-content-center align-items-center gap-3 py-3">
+      <p class="mb-0">&copy; <span id="qzn-year">2026</span> Qamazon. All rights reserved.</p>
+      <div class="d-flex gap-3">
+        <a href="#">Conditions of Use</a>
+        <a href="#">Privacy Notice</a>
+        <a href="#">Interest-Based Ads</a>
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+<script>
+  document.getElementById('qzn-year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
